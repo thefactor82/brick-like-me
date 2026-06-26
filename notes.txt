@@ -1,0 +1,18 @@
+Da preparare:
+- 8 tipi diversi di pezzi, 6 per tipo (48 in tutto)
+- Carte shape da 5, 6, 7 e 8 pezzi
+- Carte challenge: 	- costruisci ad occhi chiusi
+			- istruisci senza parlare
+			- costruisci con solo mano sx
+			- costruisci con solo mano dx
+			- costruisci usando solo gli indici
+			
+Per generare le immagini degli shape https://www.mecabricks.com/en/workshop
+
+Si potrebbero mettere limitazioni riguardanti anche i colori (se trovo i pezzi)
+Modalità:
+tutti contro tutti
+team da 2 (un istruttore e un costruttore)
+un istruttore e tutti costruiscono (a turno)
+
+
